@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index</title>
+    <link rel="stylesheet" href="stijl.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <!--navbalk-->
+    <div class="header-container">
+        <div class="logo">
+            <p><span class="explorer">Explorer</span><span class="Brussels">.brussels</span></p>
+        </div>
+        <div class="search">
+            <span class="search-icon material-symbol-outlined">search</span>
+            <input type="text" id="search-input" placeholder="Zoek naar een plaats..." />
+        </div>
+        <div class="taal-container">
+            <div class="knop">
+                <span class="material-symbols-outlined">flag</span>
+                <span class="text">NL</span>
+            </div>
+    
+            <div class="knop">
+                <span class="material-symbols-outlined">flag</span>
+                <span class="text">DE</span>
+            </div>
+    
+            <div class="knop">
+                <span class="material-symbols-outlined">flag</span>
+                <span class="text">FR</span>
+            </div>
+    
+            <div class="knop" id="thema">
+                <span class="material-symbols-outlined">dark_mode</span>
+                <span class="text"></span>
+            </div>  
+        </div>
+    </div>
+
+    <div class="item">
+
+        <!--sorteerfunctie-->
+        <div class="sort-container">
+            <label for="sort-options">Sorteren op:</label>
+            <select id="sort-options">
+                <option value="standaard">Standaard</option>
+                <option value="naam">Naam</option>
+                <option value="adres">Adres</option>
+                <option value="postcode">Postcode</option>
+            </select>
+        </div>
+           
+    
+        <div class="tabel">
+            <table id="data-table">
+                <thead>
+                    <tr>
+                        <th>Naam</th>
+                        <th>Adres</th>
+                        <th>Postcode</th>
+                        <th>Google maps</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Hier worden rijen met data van de API toegevoegd -->
+                </tbody>
+            </table>
+        </div>
+    
+        <div class="favorites">
+            <h2>Opgeslagen plaatsen</h2>
+            <ul id="saved-places">
+                <!-- De opgeslagen plaatsen worden hier weergegeven -->
+            </ul>
+            <!-- Nouveau formulaire de feedback -->
+<div class="feedback-form">
+    <h2>Geef feedback over deze site</h2>
+    <form id="feedback-form">
+        <input type="text" id="user-name" placeholder="Uw naam (minimaal 2 karakters)" required>
+        <input type="email" id="user-email" placeholder="Uw email" required>
+        <select id="rating" required>
+            <option value="">Beoordeling van de site</option>
+            <option value="5">Uitstekend (5/5)</option>
+            <option value="4">Goed (4/5)</option>
+            <option value="3">Gemiddeld (3/5)</option>
+            <option value="2">Slecht (2/5)</option>
+            <option value="1">Zeer slecht (1/5)</option>
+        </select>
+        <textarea id="feedback-text" placeholder="Uw feedback (minimaal 10 karakters)" required></textarea>
+        <button type="submit">Verstuur feedback</button>
+    </form>
+    <div id="feedback-message" style="display:none;"></div>
+</div>
+        </div>
+
+            
+
+    </div>
+
+    <div class="kaart">
+        <!--Kaart die locaties van de dataset markeert-->
+        <iframe src="https://bruxellesdata.opendatasoft.com/explore/embed/dataset/bruxelles_lieux_culturels/map/?location=11,50.88029,4.38595&basemap=jawg.sunny&static=false&datasetcard=true&scrollWheelZoom=true" width="1100" height="550" frameborder="1"></iframe>
+    </div>
+
+    <script src="script.mjs"></script>
+</body>
+
+</html>
