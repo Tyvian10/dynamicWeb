@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Social Media Formatter</h1>
+<textarea id="inputText">Dit is een veel te lang bericht voor sociale media</textarea>
+<button onclick="formatText()">Formateer</button>
+<div class="output" id="tweetOutput">Tweet verschijnt hier...</div>
+<div class="output" id="postOutput">Post verschijnt hier...</div>
+<div class="output" id="comboOutput">Gecombineerd bericht verschijnt hier...</div>
+
+<script>
+    const formatText = () => {
+        const text = document.getElementById("inputText").value;
+        
+        const formatTweet = text => text.length > 280 ? text.slice(0, 277) + '...' : text;
+        const formatPost = text => text.length > 500 ? text.slice(0, 497) + '...' : text;
+        const formatCombo = text => `${formatTweet(text)}\n\n${formatPost(text)}`;
+        
+        document.getElementById("tweetOutput").innerText = formatTweet(text);
+        document.getElementById("postOutput").innerText = formatPost(text);
+        document.getElementById("comboOutput").innerText = formatCombo(text);
+    };
+</script>
+
+</body>
+</html>
