@@ -48,15 +48,13 @@
     <div class="item">
 
         <!--sorteerfunctie-->
-        <div class="sort-container">
-            <label for="sort-options">Sorteren op:</label>
-            <select id="sort-options">
-                <option value="standaard">Standaard</option>
-                <option value="naam">Naam</option>
-                <option value="adres">Adres</option>
-                <option value="postcode">Postcode</option>
-            </select>
-        </div>
+        <select id="sort-options">
+            <option value="standaard">Standaard</option>
+            <option value="naam">Naam</option>
+            <option value="adres">Adres</option>
+            <option value="postcode">Postcode</option>
+            <option value="gemeente">Gemeente</option>
+        </select>
            
     
         <div class="tabel">
@@ -66,24 +64,31 @@
                         <th>Naam</th>
                         <th>Adres</th>
                         <th>Postcode</th>
+                        <th>Gemeente</th>
+                        <th>Telefoon</th>
+                        <th>Website</th>
                         <th>Google maps</th>
+                        <th>Opslaan</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <!-- Hier worden rijen met data van de API toegevoegd -->
+                    <!-- Ici worden rijen met data van de API toegevoegd -->
                 </tbody>
             </table>
         </div>
-    
+        
         <div class="favorites">
             <h2>Opgeslagen plaatsen</h2>
             <ul id="saved-places">
                 <!-- De opgeslagen plaatsen worden hier weergegeven -->
             </ul>
             <!-- Nouveau formulaire de feedback -->
-<div class="feedback-form">
-    <h2>Geef feedback over deze site</h2>
-    <form id="feedback-form">
+        </div>
+
+    <!-- Nouveau formulaire de feedback -->
+    <div class="feedback-form">
+        <h2>Geef feedback over deze site</h2>
+        <form id="feedback-form">
         <input type="text" id="user-name" placeholder="Uw naam (minimaal 2 karakters)" required>
         <input type="email" id="user-email" placeholder="Uw email" required>
         <select id="rating" required>
@@ -99,7 +104,6 @@
     </form>
     <div id="feedback-message" style="display:none;"></div>
 </div>
-        </div>
 
             
 
